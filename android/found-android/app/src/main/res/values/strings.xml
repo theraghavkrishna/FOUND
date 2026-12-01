@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">FOUND</string>
+    <string name="channel_protection_status">Protection Status</string>
+    <string name="channel_protection_status_desc">Quiet persistent status while FOUND protection is active.</string>
+    <string name="channel_separation_alerts">Left-Behind Alerts</string>
+    <string name="channel_separation_alerts_desc">Context-aware alerts when an earbud or case may be left behind.</string>
+    <string name="channel_recovery_updates">Recovery &amp; Health</string>
+    <string name="channel_recovery_updates_desc">Recovery confirmations and protection health notices.</string>
+</resources>

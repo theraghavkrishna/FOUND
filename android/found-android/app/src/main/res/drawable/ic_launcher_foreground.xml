@@ -1,0 +1,30 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer subtle Porcelain ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,54m-27,0a27,27 0,1 1,54 0a27,27 0,1 1,-54 0"
+        android:strokeWidth="3.2"
+        android:strokeColor="#F4F0E8" />
+    <!-- Left earbud node -->
+    <path
+        android:fillColor="#F4F0E8"
+        android:pathData="M39,43a6,6 0,1 0,12 0a6,6 0,1 0,-12 0z" />
+    <path
+        android:fillColor="#F4F0E8"
+        android:pathData="M43,48h4v14h-4z" />
+    <!-- Right earbud node -->
+    <path
+        android:fillColor="#C65D32"
+        android:pathData="M57,43a6,6 0,1 0,12 0a6,6 0,1 0,-12 0z" />
+    <path
+        android:fillColor="#C65D32"
+        android:pathData="M61,48h4v14h-4z" />
+    <!-- Case base indicator -->
+    <path
+        android:fillColor="#2BD98E"
+        android:pathData="M49,69a5,2.5 0,1 0,10 0a5,2.5 0,1 0,-10 0z" />
+</vector>

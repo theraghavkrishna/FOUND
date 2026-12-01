@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --bg-porcelain: #F4F0E8;
+  --bg-porcelain-elevated: #FAF8F3;
+  --border-porcelain: #E2DBCD;
+  --ink-carbon: #191817;
+  --ink-muted: #5E5A55;
+  --accent-signal: #C65D32;
+  --state-safe: #1D8A56;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-porcelain);
+  color: var(--ink-carbon);
+}
+
+body {
+  background-color: var(--bg-porcelain);
+  color: var(--ink-carbon);
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-display {
+  font-family: var(--font-serif), Georgia, serif;
+  font-optical-sizing: auto;
+  letter-spacing: -0.025em;
+  line-height: 1.03;
+}
+
+.tabular-mono {
+  font-family: var(--font-mono), monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.pressable {
+  transition: transform 150ms var(--ease-out), background-color 180ms var(--ease-out), border-color 180ms var(--ease-out);
+}
+
+.pressable:active {
+  transform: scale(0.97);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .pressable-lift:hover {
+    transform: translateY(-1px);
+  }
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-signal);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .pressable,
+  .pressable-lift {
+    transition: background-color 150ms ease, border-color 150ms ease;
+    transform: none !important;
+  }
+}

@@ -1,0 +1,35 @@
+# Gradle & Android
+.gradle/
+**/build/
+local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+*.jks
+*.keystore
+keystore.properties
+google-services.json
+.cxx/
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+captures/
+.navigation/
+.externalNativeBuild/
+
+# Node / Next.js
+node_modules/
+website/found-web/.next/
+website/found-web/out/
+website/found-web/playwright-report/
+website/found-web/test-results/
+.env
+.env.local
+.env*.local
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db

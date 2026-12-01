@@ -1,0 +1,18 @@
+{
+  "version": "0.1.0-alpha",
+  "buildCode": 1,
+  "releaseDate": "2026-12-01",
+  "minAndroid": "Android 8.0+ (API 26)",
+  "targetAndroid": "Android 15 (API 35)",
+  "apkFileName": "found-v0.1.0-alpha.apk",
+  "apkPath": "/downloads/found-v0.1.0-alpha.apk",
+  "fileSizeMb": "18.09 MB",
+  "sha256": "1abc64170d4776a7dbea9ccae235b3dbbda5b81cbafa3b466297b26e06012d6b",
+  "compatibilityNotes": "Level 1 Memory & Walk-Away Detection works across standard Bluetooth TWS earbuds. Live BLE Proximity & Hunt Mode automatically activates on earbuds that broadcast BLE advertisements outside a closed case.",
+  "releaseNotes": [
+    "Independent Left earbud, Right earbud, and Charging case state engine with transient-blip debouncing",
+    "Contextual Protection Modes (Quiet, Balanced, Protective) and temporary Intentional Separation controls",
+    "Unified Find router: live smoothed Hunt Mode when detectable, Last-Known Detective & adaptive checklist when offline",
+    "Built-in Phase 1 Hardware Reality Lab for live BLE advertisement inspection and capability export"
+  ]
+}
